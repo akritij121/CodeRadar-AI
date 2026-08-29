@@ -30,3 +30,9 @@ yarn-error.log*
 .DS_Store
 .vscode/
 .idea/
+
+# Word Documents & Helper Scripts
+*.docx
+~$*.docx
+create_word_doc.py
+generate_unabridged_word_doc.py

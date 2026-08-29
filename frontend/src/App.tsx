@@ -324,8 +324,8 @@ export const App: React.FC = () => {
       <footer className="border-t border-white/10 bg-[#070A12] py-6 text-center text-xs text-slate-500">
         <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
-            <span className="font-bold text-slate-300">FlowSense AI</span>
-            <span>— Repository Intelligence & Engineering Workload Analytics</span>
+            <span className="font-bold text-slate-300">CodeRadar AI</span>
+            <span>— Repository Data Analytics & Engineering Intelligence</span>
           </div>
           <div className="flex items-center gap-4 text-slate-400">
             <span className="hover:text-cyan-400 cursor-pointer">Privacy Policy</span>

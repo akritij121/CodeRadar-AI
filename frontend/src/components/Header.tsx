@@ -26,10 +26,10 @@ export const Header: React.FC<HeaderProps> = ({
           </div>
           <div>
             <span className="font-bold text-lg tracking-tight text-white flex items-center gap-1.5">
-              FlowSense <span className="text-cyan-400 font-extrabold">AI</span>
+              CodeRadar <span className="text-cyan-400 font-extrabold">AI</span>
             </span>
             <p className="text-[11px] text-slate-400 hidden sm:block font-medium">
-              Repository Intelligence & Workload Analytics
+              Repository Data Analytics & Engineering Intelligence
             </p>
           </div>
         </div>

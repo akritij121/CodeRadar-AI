@@ -12,7 +12,7 @@ def generate_csv_report(analysis: RepositoryAnalysisResult) -> str:
     writer = csv.writer(output)
     
     # Write header
-    writer.writerow(["FlowSense AI - Contributor Workload Analysis Report"])
+    writer.writerow(["CodeRadar AI - Contributor Workload Analysis Report"])
     writer.writerow(["Repository", f"{analysis.repo_owner}/{analysis.repo_name}"])
     writer.writerow(["Analyzed At", analysis.analyzed_at])
     writer.writerow(["Repo Health Score", analysis.metrics.repo_health_score])
@@ -76,7 +76,7 @@ def generate_pdf_report(analysis: RepositoryAnalysisResult) -> bytes:
     )
 
     story = []
-    story.append(Paragraph(f"FlowSense AI - Repository Intelligence Report", title_style))
+    story.append(Paragraph(f"CodeRadar AI - Repository Intelligence Report", title_style))
     story.append(Paragraph(f"Repository: {analysis.repo_owner}/{analysis.repo_name} | Generated: {analysis.analyzed_at}", subtitle_style))
     story.append(Spacer(1, 12))
     

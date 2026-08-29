@@ -3,7 +3,7 @@ import json
 import os
 from typing import Optional, Dict, Any
 
-DB_PATH = os.path.join(os.path.dirname(__file__), "flowsense.db")
+DB_PATH = os.path.join(os.path.dirname(__file__), "coderadar.db")
 
 def init_db():
     os.makedirs(os.path.dirname(DB_PATH), exist_ok=True)

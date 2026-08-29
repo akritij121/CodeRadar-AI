@@ -58,7 +58,7 @@ def analyze_git_repository(repo_url: str, github_token: str = "") -> Dict[str, A
         
         # High-speed commit log extraction with numstat in single process call
         try:
-            raw_log = repo.git.log("-n", "120", "--numstat", "--format=FLOWSENSE_COMMIT|%H|%an|%ae|%aI|%s")
+            raw_log = repo.git.log("-n", "120", "--numstat", "--format=CODERADAR_COMMIT|%H|%an|%ae|%aI|%s")
         except Exception as log_err:
             print(f"Git log failed: {log_err}. Using simulation.")
             return generate_simulated_repo_analysis(owner, repo_name, sanitized_url)
@@ -73,7 +73,7 @@ def analyze_git_repository(repo_url: str, github_token: str = "") -> Dict[str, A
             if not line:
                 continue
                 
-            if line.startswith("FLOWSENSE_COMMIT|"):
+            if line.startswith("CODERADAR_COMMIT|"):
                 # Save previous commit if exists
                 if current_commit:
                     commits_data.append(current_commit)

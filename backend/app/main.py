@@ -18,7 +18,7 @@ from app.database.db import get_cached_analysis, save_analysis_cache
 app = FastAPI(
     title=settings.PROJECT_NAME,
     version=settings.VERSION,
-    description="FlowSense AI - Repository Intelligence & Engineering Workload Analytics API"
+    description="CodeRadar AI - Repository Data Analytics & Engineering Intelligence API"
 )
 
 # Enable CORS for frontend Vite dev server & production
@@ -139,7 +139,7 @@ def export_csv_report(repo_url: str = Query(...)):
     return Response(
         content=csv_data,
         media_type="text/csv",
-        headers={"Content-Disposition": f"attachment; filename=FlowSense_{analysis.repo_name}_Report.csv"}
+        headers={"Content-Disposition": f"attachment; filename=CodeRadar_{analysis.repo_name}_Report.csv"}
     )
 
 @app.get("/api/export/pdf")
@@ -154,5 +154,5 @@ def export_pdf_report(repo_url: str = Query(...)):
     return Response(
         content=pdf_bytes,
         media_type="application/pdf",
-        headers={"Content-Disposition": f"attachment; filename=FlowSense_{analysis.repo_name}_Report.pdf"}
+        headers={"Content-Disposition": f"attachment; filename=CodeRadar_{analysis.repo_name}_Report.pdf"}
     )

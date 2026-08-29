@@ -1,8 +1,8 @@
-# FlowSense AI 🚀
+# CodeRadar AI 🚀
 
-> **"AI-powered Repository Intelligence & Engineering Workload Analytics"**
+> **"Repository Data Analytics & Engineering Intelligence Platform"**
 
-FlowSense AI is a production-quality SaaS application designed to analyze GitHub repositories and provide deep engineering insights about workload distribution, repository health, contributor activity, ownership concentration, bus factor, and workload risk using Machine Learning & Generative AI.
+CodeRadar AI is a production-grade SaaS application designed to analyze GitHub repositories and provide deep engineering insights about workload distribution, repository health, contributor activity, ownership concentration, bus factor, and workload risk using Machine Learning & Generative AI.
 
 ---
 
@@ -22,7 +22,7 @@ FlowSense AI is a production-quality SaaS application designed to analyze GitHub
 ## 📐 Clean Architecture
 
 ```
-FlowSense-AI/
+CodeRadar-AI/
 ├── backend/
 │   ├── app/
 │   │   ├── main.py                   # FastAPI initialization & endpoints
@@ -174,4 +174,4 @@ Access the application at `http://localhost:3000`.
 
 ## ⚖️ Policy & Workload Disclaimer
 
-FlowSense AI strictly measures repository workload concentration, engineering balance, and code maintenance risk. It **never** diagnoses burnout or makes medical claims, maintaining strictly objective engineering terminology ("Workload Concentration", "Knowledge Bottleneck", "Ownership Concentration").
+CodeRadar AI strictly measures repository workload concentration, engineering balance, and code maintenance risk. It **never** diagnoses burnout or makes medical claims, maintaining strictly objective engineering terminology ("Workload Concentration", "Knowledge Bottleneck", "Ownership Concentration").

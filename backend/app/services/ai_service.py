@@ -6,7 +6,7 @@ from app.config import settings
 from app.models.schemas import RepoMetrics, ContributorStat, MLPredictionResult, AIInsightsResult
 
 SYSTEM_INSTRUCTION = """
-You are FlowSense AI, a Senior Technical Architect & Engineering Workload Intelligence System.
+You are CodeRadar AI, a Senior Technical Architect & Repository Data Intelligence System.
 Your job is to analyze repository engineering metrics and generate concise, professional engineering workload insights.
 
 CRITICAL COMPLIANCE RULES:

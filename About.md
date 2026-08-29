@@ -1,10 +1,10 @@
-# FlowSense AI — About the Project 🚀
+# CodeRadar AI — About the Project 🚀
 
-Welcome to **FlowSense AI**! This document explains what this project is, why it was created, how every piece works, and how we built it—all written in simple, everyday English so anyone can understand it, even without a background in coding.
+Welcome to **CodeRadar AI**! This document explains what this project is, why it was created, how every piece works, and how we built it—all written in simple, everyday English so anyone can understand it, even without a background in coding.
 
 ---
 
-## 🌟 1. What is FlowSense AI?
+## 🌟 1. What is CodeRadar AI?
 
 Imagine a busy restaurant kitchen with five chefs. If only **one** chef knows the secret recipe for the signature sauce, and that chef gets sick or goes on vacation, the whole restaurant is in trouble. 
 
@@ -13,7 +13,7 @@ In the software world, computer programs and applications are written by teams o
 - Sometimes team members work late into the night or on weekends, which can lead to fatigue and errors.
 - If only one person understands how a critical piece of the software works, the company faces a huge risk if that person leaves.
 
-**FlowSense AI is an intelligent health checkup tool for software projects.** It analyzes the work history of a software project, measures how balanced the workload is, predicts potential risks using Artificial Intelligence, and gives friendly, actionable recommendations to help teams collaborate better and stay healthy.
+**CodeRadar AI is an intelligent health checkup tool for software projects.** It analyzes the work history of a software project, measures how balanced the workload is, predicts potential risks using Artificial Intelligence, and gives friendly, actionable recommendations to help teams collaborate better and stay healthy.
 
 ---
 
